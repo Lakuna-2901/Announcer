@@ -2,20 +2,20 @@
 # Required configuration
 #
 main: net.okocraft.announcer.Announcer
-name: @project.name@
-version: @project.version@
+name: Announcer
+version: 1.0.1-lakuna.1
 
 #
 # Recommended configuration
 #
-api-version: "1.14"
+api-version: 1.21
 
 #
 # Optional configuration
 #
 author: akaregi
-description: @project.description@
-website: @project.url@
+description: Announcer. A tool to broadcast messages.
+website: https://github.com/okocraft/Announcer
 
 #
 # CommandDispatcher
