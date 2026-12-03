@@ -39,3 +39,14 @@ GNU General Public License for more details.
 You should have received a copy of the GNU General Public License
 along with this program.  If not, see <https://www.gnu.org/licenses/>.
 ```
+
+---
+
+## Revival port — Paper 1.21.1
+
+This repository is an unofficial revival fork of [okocraft/Announcer](https://github.com/okocraft/Announcer). The original project is no longer maintained for current servers, so it has been ported to **Paper 1.21.1** (Java 21). All credit for the original plugin goes to its original author(s). The original license and copyright notices are preserved unchanged — see `LICENSE` in this repository (license: GPL-3.0).
+
+Current port version: **1.0.1-lakuna.1** — see [CHANGELOG.md](CHANGELOG.md) for the port's change history.
+
+What changed in the port:
+- Build migrated from Gradle/Kotlin 1.3.41 to Maven/Kotlin 1.9.24; Paper API 1.21.1; JVM 21. The Kotlin code is unchanged.
